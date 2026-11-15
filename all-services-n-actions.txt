@@ -289,6 +289,8 @@ agentaccess-mcp:CallForwardedTool
 agentaccess-mcp:CheckConnectionStatus
 agentaccess-mcp:CloseSession
 agentaccess-mcp:DoubleClick
+agentaccess-mcp:ExecuteSequence
+agentaccess-mcp:GetCurrentUser
 agentaccess-mcp:GetScreenshot
 agentaccess-mcp:GetSessionInfo
 agentaccess-mcp:HoldKey
@@ -303,9 +305,11 @@ agentaccess-mcp:MiddleClick
 agentaccess-mcp:MovePointer
 agentaccess-mcp:RightClick
 agentaccess-mcp:Scroll
+agentaccess-mcp:SwitchUser
 agentaccess-mcp:ToggleAppSwitcher
 agentaccess-mcp:TripleClick
 agentaccess-mcp:TypeText
+agentaccess-mcp:Wait
 aidevops:AllowVendedLogDeliveryForResource
 aidevops:AssociateService
 aidevops:CreateAccessToken
@@ -343,14 +347,18 @@ aidevops:GetAssociation
 aidevops:GetBacklogTask
 aidevops:GetCatalogCapability
 aidevops:GetChat
+aidevops:GetKnowledgeGraph
 aidevops:GetKnowledgeItem
 aidevops:GetOperatorApp
+aidevops:GetPlan
 aidevops:GetRecommendation
 aidevops:GetService
 aidevops:GetTrigger
 aidevops:InitiateChatForCase
 aidevops:ListAccessTokens
+aidevops:ListAgentSpaceMetrics
 aidevops:ListAgentSpaces
+aidevops:ListAssetChanges
 aidevops:ListAssetFiles
 aidevops:ListAssetTypes
 aidevops:ListAssetVersions
@@ -379,6 +387,7 @@ aidevops:RotateAccessToken
 aidevops:SearchAssets
 aidevops:SearchServiceAccessibleResource
 aidevops:SendMessage
+aidevops:StopPlan
 aidevops:TagResource
 aidevops:UntagResource
 aidevops:UpdateAgentSpace
@@ -428,6 +437,7 @@ aiops:UpdateInvestigationEvent
 aiops:UpdateInvestigationGroup
 aiops:UpdateReport
 aiops:ValidateInvestigationGroup
+airflow-serverless:CreateAirflowUiUrl
 airflow-serverless:CreateWorkflow
 airflow-serverless:DeleteWorkflow
 airflow-serverless:GetTaskInstance
@@ -1113,6 +1123,7 @@ appstream:UpdateApplication
 appstream:UpdateDirectoryConfig
 appstream:UpdateEntitlement
 appstream:UpdateFleet
+appstream:UpdateImageBuilder
 appstream:UpdateImagePermissions
 appstream:UpdateStack
 appstream:UpdateThemeForStack
@@ -1814,6 +1825,7 @@ aws-marketplace:GetOfferTerms
 aws-marketplace:GetProduct
 aws-marketplace:GetResourcePolicy
 aws-marketplace:GetSellerDashboard
+aws-marketplace:GetSellerReportingData
 aws-marketplace:GetTaxComplianceProfile
 aws-marketplace:GetVerification
 aws-marketplace:GetVerificationEvidence
@@ -3720,7 +3732,9 @@ cloudformation:PublishType
 cloudformation:RecordHandlerProgress
 cloudformation:RegisterPublisher
 cloudformation:RegisterType
+cloudformation:RemoveAlias
 cloudformation:RollbackStack
+cloudformation:SetAlias
 cloudformation:SetStackPolicy
 cloudformation:SetTypeConfiguration
 cloudformation:SetTypeDefaultVersion
@@ -4076,6 +4090,7 @@ cloudwatch:DeleteDomainForOrganization
 cloudwatch:DeleteIngestionEndpoint
 cloudwatch:DeleteInsightRules
 cloudwatch:DeleteIntegration
+cloudwatch:DeleteMetricDataQueryDefinition
 cloudwatch:DeleteMetricStream
 cloudwatch:DeleteOmniDashboard
 cloudwatch:DeleteOmniThread
@@ -4113,6 +4128,7 @@ cloudwatch:GetInsightRuleReport
 cloudwatch:GetIntegration
 cloudwatch:GetIntelligenceConfiguration
 cloudwatch:GetMetricData
+cloudwatch:GetMetricDataQueryDefinition
 cloudwatch:GetMetricStatistics
 cloudwatch:GetMetricStream
 cloudwatch:GetMetricWidgetImage
@@ -4129,6 +4145,7 @@ cloudwatch:GetServiceLevelObjective
 cloudwatch:GetSpace
 cloudwatch:GetSpaceCredentials
 cloudwatch:GetSpaceCredentialsForOrganization
+cloudwatch:GetSpaceDataAccess
 cloudwatch:GetTelemetryQueryResults
 cloudwatch:GetTopologyDiscoveryStatus
 cloudwatch:GetTopologyMap
@@ -4147,6 +4164,7 @@ cloudwatch:ListEntitiesForMetric
 cloudwatch:ListIngestionEndpoints
 cloudwatch:ListIntegrations
 cloudwatch:ListManagedInsightRules
+cloudwatch:ListMetricDataQueryDefinitions
 cloudwatch:ListMetricStreams
 cloudwatch:ListMetrics
 cloudwatch:ListOmniDashboards
@@ -4170,6 +4188,7 @@ cloudwatch:PutLogAlarm
 cloudwatch:PutManagedInsightRules
 cloudwatch:PutMetricAlarm
 cloudwatch:PutMetricData
+cloudwatch:PutMetricDataQueryDefinition
 cloudwatch:PutMetricStream
 cloudwatch:PutPipelineRule
 cloudwatch:PutProfileRecords
@@ -4749,9 +4768,11 @@ cognito-idp:AdminLinkProviderForUser
 cognito-idp:AdminListDevices
 cognito-idp:AdminListGroupsForUser
 cognito-idp:AdminListUserAuthEvents
+cognito-idp:AdminListUserSessions
 cognito-idp:AdminRemoveUserFromGroup
 cognito-idp:AdminResetUserPassword
 cognito-idp:AdminRespondToAuthChallenge
+cognito-idp:AdminRevokeUserSession
 cognito-idp:AdminSetUserMFAPreference
 cognito-idp:AdminSetUserPassword
 cognito-idp:AdminSetUserSettings
@@ -4813,7 +4834,9 @@ cognito-idp:GetTokensFromRefreshToken
 cognito-idp:GetUICustomization
 cognito-idp:GetUser
 cognito-idp:GetUserAttributeVerificationCode
+cognito-idp:GetUserPoolClientSessionConfiguration
 cognito-idp:GetUserPoolMfaConfig
+cognito-idp:GetUserPoolSessionConfiguration
 cognito-idp:GetWebACLForResource
 cognito-idp:GlobalSignOut
 cognito-idp:InitiateAuth
@@ -4829,16 +4852,20 @@ cognito-idp:ListUserPoolClientSecrets
 cognito-idp:ListUserPoolClients
 cognito-idp:ListUserPoolReplicas
 cognito-idp:ListUserPools
+cognito-idp:ListUserSessions
 cognito-idp:ListUsers
 cognito-idp:ListUsersInGroup
 cognito-idp:ResendConfirmationCode
 cognito-idp:RespondToAuthChallenge
 cognito-idp:RevokeToken
+cognito-idp:RevokeUserSession
 cognito-idp:SetLogDeliveryConfiguration
 cognito-idp:SetRiskConfiguration
 cognito-idp:SetUICustomization
 cognito-idp:SetUserMFAPreference
+cognito-idp:SetUserPoolClientSessionConfiguration
 cognito-idp:SetUserPoolMfaConfig
+cognito-idp:SetUserPoolSessionConfiguration
 cognito-idp:SetUserSettings
 cognito-idp:SignUp
 cognito-idp:StartUserImportJob
@@ -7108,6 +7135,7 @@ ec2:CreateCapacityManagerDataExport
 ec2:CreateCapacityReservation
 ec2:CreateCapacityReservationBySplitting
 ec2:CreateCapacityReservationCancellationQuote
+ec2:CreateCapacityReservationDateChangeQuote
 ec2:CreateCapacityReservationFleet
 ec2:CreateCarrierGateway
 ec2:CreateClientVpnEndpoint
@@ -7219,6 +7247,7 @@ ec2:DeleteApplicationStatusCheck
 ec2:DeleteCapacityManagerDataExport
 ec2:DeleteCarrierGateway
 ec2:DeleteClientVpnEndpoint
+ec2:DeleteClientVpnEndpointAuthorizationPolicy
 ec2:DeleteClientVpnRoute
 ec2:DeleteCoipCidr
 ec2:DeleteCoipPool
@@ -7345,6 +7374,7 @@ ec2:DescribeCapacityBlocks
 ec2:DescribeCapacityManagerDataExports
 ec2:DescribeCapacityReservationBillingRequests
 ec2:DescribeCapacityReservationCancellationQuotes
+ec2:DescribeCapacityReservationDateChangeQuotes
 ec2:DescribeCapacityReservationFleets
 ec2:DescribeCapacityReservationTopology
 ec2:DescribeCapacityReservations
@@ -7609,6 +7639,7 @@ ec2:GetCapacityManagerMetricData
 ec2:GetCapacityManagerMetricDimensions
 ec2:GetCapacityManagerMonitoredTagKeys
 ec2:GetCapacityReservationUsage
+ec2:GetClientVpnEndpointAuthorizationPolicy
 ec2:GetCoipPoolUsage
 ec2:GetConsoleOutput
 ec2:GetConsoleScreenshot
@@ -7622,6 +7653,7 @@ ec2:GetGroupsForCapacityReservation
 ec2:GetHostReservationPurchasePreview
 ec2:GetImageAncestry
 ec2:GetImageBlockPublicAccessState
+ec2:GetImageFindings
 ec2:GetInstanceMetadataDefaults
 ec2:GetInstanceTpmEkPub
 ec2:GetInstanceTypesFromInstanceRequirements
@@ -7662,6 +7694,7 @@ ec2:GetSerialConsoleAccessStatus
 ec2:GetSnapshotBlockPublicAccessState
 ec2:GetSpotPlacementScores
 ec2:GetSubnetCidrReservations
+ec2:GetTransitGatewayAttachmentNatConfiguration
 ec2:GetTransitGatewayAttachmentPropagations
 ec2:GetTransitGatewayMeteringPolicyEntries
 ec2:GetTransitGatewayMulticastDomainAssociations
@@ -7698,6 +7731,7 @@ ec2:ModifyAvailabilityZoneGroup
 ec2:ModifyCapacityReservation
 ec2:ModifyCapacityReservationFleet
 ec2:ModifyClientVpnEndpoint
+ec2:ModifyClientVpnEndpointAuthorizationPolicy
 ec2:ModifyDefaultCreditSpecification
 ec2:ModifyEbsDefaultKmsKeyId
 ec2:ModifyFleet
@@ -7747,6 +7781,7 @@ ec2:ModifyTrafficMirrorFilterNetworkServices
 ec2:ModifyTrafficMirrorFilterRule
 ec2:ModifyTrafficMirrorSession
 ec2:ModifyTransitGateway
+ec2:ModifyTransitGatewayAttachmentNatConfiguration
 ec2:ModifyTransitGatewayMeteringPolicy
 ec2:ModifyTransitGatewayPolicyTableEntry
 ec2:ModifyTransitGatewayPrefixListReference
@@ -8786,6 +8821,7 @@ es:StartMigration
 es:StartServiceSoftwareUpdate
 es:SwitchoverReplication
 es:UpdateApplication
+es:UpdateClone
 es:UpdateDataSource
 es:UpdateDirectQueryDataSource
 es:UpdateDomainConfig
@@ -9317,6 +9353,7 @@ fsx:UpdateSnapshot
 fsx:UpdateStorageVirtualMachine
 fsx:UpdateVolume
 gamelift:AcceptMatch
+gamelift:AllowVendedLogDeliveryForResource
 gamelift:ClaimGameServer
 gamelift:CreateAlias
 gamelift:CreateBuild
@@ -10202,6 +10239,7 @@ guardduty:ListDetectors
 guardduty:ListFilters
 guardduty:ListFindings
 guardduty:ListIPSets
+guardduty:ListInvestigationRecords
 guardduty:ListInvestigations
 guardduty:ListInvitations
 guardduty:ListMalwareProtectionPlans
@@ -14811,6 +14849,7 @@ observabilityadmin:UpdateTelemetryRuleForOrganization
 observabilityadmin:ValidateTelemetryPipelineConfiguration
 odb:AcceptMarketplaceRegistration
 odb:AssociateIamRoleToResource
+odb:AssociateVirtualMachinesToCloudVmCluster
 odb:AssociateVirtualMachinesToExadbVmCluster
 odb:CreateAutonomousDatabase
 odb:CreateAutonomousDatabaseBackup
@@ -14838,6 +14877,7 @@ odb:DeleteOdbNetwork
 odb:DeleteOdbPeeringConnection
 odb:DeleteResourcePolicy
 odb:DisassociateIamRoleFromResource
+odb:DisassociateVirtualMachinesFromCloudVmCluster
 odb:DisassociateVirtualMachinesFromExadbVmCluster
 odb:FailoverAutonomousDatabase
 odb:GetAutonomousDatabase
@@ -14892,7 +14932,10 @@ odb:TagResource
 odb:UntagResource
 odb:UpdateAutonomousDatabase
 odb:UpdateAutonomousDatabaseBackup
+odb:UpdateCloudAutonomousVmCluster
 odb:UpdateCloudExadataInfrastructure
+odb:UpdateCloudExadataInfrastructureStorageCapacity
+odb:UpdateCloudVmCluster
 odb:UpdateExadbVmCluster
 odb:UpdateExascaleCloudExadataInfrastructure
 odb:UpdateExascaleDbStorageVault
@@ -14902,6 +14945,7 @@ odb:UpdateOdbPeeringConnection
 odb:UpdateOutboundIntegration
 omics:AbortMultipartReadSetUpload
 omics:AcceptShare
+omics:AuthorizeRunProcessing
 omics:BatchDeleteReadSet
 omics:CancelAnnotationImportJob
 omics:CancelRun
@@ -17561,8 +17605,10 @@ route53:ChangeTagsForResource
 route53:CreateCidrCollection
 route53:CreateHealthCheck
 route53:CreateHostedZone
+route53:CreateIpGuardrailPolicy
 route53:CreateKeySigningKey
 route53:CreateQueryLoggingConfig
+route53:CreateResourceRecordSetProtections
 route53:CreateReusableDelegationSet
 route53:CreateTrafficPolicy
 route53:CreateTrafficPolicyInstance
@@ -17572,8 +17618,10 @@ route53:DeactivateKeySigningKey
 route53:DeleteCidrCollection
 route53:DeleteHealthCheck
 route53:DeleteHostedZone
+route53:DeleteIpGuardrailPolicy
 route53:DeleteKeySigningKey
 route53:DeleteQueryLoggingConfig
+route53:DeleteResourceRecordSetProtections
 route53:DeleteReusableDelegationSet
 route53:DeleteTrafficPolicy
 route53:DeleteTrafficPolicyInstance
@@ -17593,6 +17641,7 @@ route53:GetHealthCheckStatus
 route53:GetHostedZone
 route53:GetHostedZoneCount
 route53:GetHostedZoneLimit
+route53:GetIpGuardrailPolicy
 route53:GetQueryLoggingConfig
 route53:GetReusableDelegationSet
 route53:GetReusableDelegationSetLimit
@@ -17607,7 +17656,9 @@ route53:ListHealthChecks
 route53:ListHostedZones
 route53:ListHostedZonesByName
 route53:ListHostedZonesByVPC
+route53:ListIpGuardrailPolicies
 route53:ListQueryLoggingConfigs
+route53:ListResourceRecordSetProtections
 route53:ListResourceRecordSets
 route53:ListReusableDelegationSets
 route53:ListTagsForResource
@@ -17622,6 +17673,7 @@ route53:TestDNSAnswer
 route53:UpdateHealthCheck
 route53:UpdateHostedZoneComment
 route53:UpdateHostedZoneFeatures
+route53:UpdateIpGuardrailPolicy
 route53:UpdateTrafficPolicyComment
 route53:UpdateTrafficPolicyInstance
 route53domains:AcceptDomainTransferFromAnotherAwsAccount
@@ -17725,6 +17777,7 @@ route53profiles:ListTagsForResource
 route53profiles:PutProfilePolicy
 route53profiles:TagResource
 route53profiles:UntagResource
+route53profiles:UpdateProfileAssociation
 route53profiles:UpdateProfileResourceAssociation
 route53resolver:AssociateFirewallRuleGroup
 route53resolver:AssociateFirewallRuleGroupWithService
@@ -18175,6 +18228,7 @@ s3tables:GetNamespace
 s3tables:GetTable
 s3tables:GetTableBucket
 s3tables:GetTableBucketEncryption
+s3tables:GetTableBucketLogging
 s3tables:GetTableBucketMaintenanceConfiguration
 s3tables:GetTableBucketMetricsConfiguration
 s3tables:GetTableBucketPolicy
@@ -18198,6 +18252,7 @@ s3tables:ListTableMigrations
 s3tables:ListTables
 s3tables:ListTagsForResource
 s3tables:PutTableBucketEncryption
+s3tables:PutTableBucketLogging
 s3tables:PutTableBucketMaintenanceConfiguration
 s3tables:PutTableBucketMetricsConfiguration
 s3tables:PutTableBucketPolicy
@@ -18883,15 +18938,19 @@ sdb:ListExports
 sdb:PutAttributes
 sdb:Select
 sdb:StartDomainExport
+secretsmanager:AcceptCrossAccountReplication
+secretsmanager:AssociateCrossAccountReplica
 secretsmanager:BatchGetSecretValue
 secretsmanager:CancelRotateSecret
 secretsmanager:CreateSecret
 secretsmanager:DeleteResourcePolicy
 secretsmanager:DeleteSecret
 secretsmanager:DescribeSecret
+secretsmanager:DisassociateCrossAccountReplica
 secretsmanager:GetRandomPassword
 secretsmanager:GetResourcePolicy
 secretsmanager:GetSecretValue
+secretsmanager:ListResourcePolicies
 secretsmanager:ListSecretVersionIds
 secretsmanager:ListSecrets
 secretsmanager:PutResourcePolicy
@@ -19024,6 +19083,7 @@ securityagent:ListThreatModelJobs
 securityagent:ListThreatModels
 securityagent:ListThreats
 securityagent:PutDesignReviewFeedback
+securityagent:ResumePentestJob
 securityagent:StartCodeRemediation
 securityagent:StartCodeReviewJob
 securityagent:StartPentestJob
@@ -19116,6 +19176,7 @@ securityhub:GetAdhocInsightResults
 securityhub:GetAdministratorAccount
 securityhub:GetAggregatorV2
 securityhub:GetAutomationRuleV2
+securityhub:GetCSPMOrganizationsImportStatus
 securityhub:GetConfigurationPolicy
 securityhub:GetConfigurationPolicyAssociation
 securityhub:GetConnector
@@ -19168,6 +19229,7 @@ securityhub:ListOrganizationAdminAccounts
 securityhub:ListSecurityControlDefinitions
 securityhub:ListStandardsControlAssociations
 securityhub:ListTagsForResource
+securityhub:PutCSPMOrganizationsImportStatus
 securityhub:SendFindingEvents
 securityhub:SendInsightEvents
 securityhub:StartConfigurationPolicyAssociation
@@ -19187,6 +19249,7 @@ securityhub:UpdateInsight
 securityhub:UpdateOrganizationConfiguration
 securityhub:UpdateSecurityControl
 securityhub:UpdateSecurityHubConfiguration
+securityhub:UpdateSecurityHubV2
 securityhub:UpdateStandardsControl
 securitylake:CreateAwsLogSource
 securitylake:CreateCustomLogSource
@@ -19706,6 +19769,7 @@ signer:UntagResource
 signin:Authenticate
 signin:AuthorizeOAuth2Access
 signin:CreateAccount
+signin:CreateBearerToken
 signin:CreateOAuth2PublicClient
 signin:CreateOAuth2Token
 signin:CreateTrustedIdentityPropagationApplicationForConsole
@@ -21205,6 +21269,7 @@ transfer:UpdateWebAppCustomization
 transform-custom:BatchCreateFindings
 transform-custom:BatchUpdateFindings
 transform-custom:CompleteTransformationPackageUpload
+transform-custom:ContributeKnowledgeItems
 transform-custom:ConverseStream
 transform-custom:CreateAnalysis
 transform-custom:CreateCampaign
@@ -21218,6 +21283,7 @@ transform-custom:DeleteFinding
 transform-custom:DeleteKnowledgeItem
 transform-custom:DeleteRemediation
 transform-custom:DeleteRepository
+transform-custom:DeleteResourcePolicy
 transform-custom:DeleteSource
 transform-custom:DeleteTransformationPackage
 transform-custom:ExecuteTransformation
@@ -21229,6 +21295,7 @@ transform-custom:GetFindingGroups
 transform-custom:GetKnowledgeItem
 transform-custom:GetRemediation
 transform-custom:GetRepository
+transform-custom:GetResourcePolicy
 transform-custom:GetSource
 transform-custom:GetTransformationPackageUrl
 transform-custom:ListAnalyses
@@ -21243,6 +21310,7 @@ transform-custom:ListSources
 transform-custom:ListTagsForResource
 transform-custom:ListTransformationPackageMetadata
 transform-custom:ListTransformationPackageShares
+transform-custom:PutResourcePolicy
 transform-custom:SendTelemetryEvent
 transform-custom:ShareTransformationPackage
 transform-custom:TagResource
@@ -21359,6 +21427,7 @@ user-subscriptions:DeleteClaim
 user-subscriptions:GetAutoTopUpRule
 user-subscriptions:GetCurrentPlanDetails
 user-subscriptions:GetEffectiveUsageLimit
+user-subscriptions:GetOverageConfig
 user-subscriptions:GetPurchaseSession
 user-subscriptions:GetUsageLimitHistory
 user-subscriptions:ListApplicationClaims
@@ -21366,6 +21435,7 @@ user-subscriptions:ListClaimAddOns
 user-subscriptions:ListClaims
 user-subscriptions:ListEntitlements
 user-subscriptions:ListUsageLimits
+user-subscriptions:ListUsagesAndLimits
 user-subscriptions:ListUserSubscriptions
 user-subscriptions:SetAutoTopUpRule
 user-subscriptions:SetOverageConfig
@@ -21768,8 +21838,11 @@ wam:AuthenticatePackager
 wellarchitected:AssociateLenses
 wellarchitected:AssociateProfiles
 wellarchitected:ConfigureIntegration
+wellarchitected:CreateAgentBasicProfile
 wellarchitected:CreateAgentContext
 wellarchitected:CreateAgentGoal
+wellarchitected:CreateAgentOrganizationalProfile
+wellarchitected:CreateAgentOrganizationalReport
 wellarchitected:CreateAgentProfile
 wellarchitected:CreateLensShare
 wellarchitected:CreateLensVersion
@@ -21782,7 +21855,10 @@ wellarchitected:CreateWorkload
 wellarchitected:CreateWorkloadShare
 wellarchitected:DeleteAgentContext
 wellarchitected:DeleteAgentGoal
+wellarchitected:DeleteAgentOrganizationalReport
 wellarchitected:DeleteAgentProfile
+wellarchitected:DeleteAgentProfilePolicy
+wellarchitected:DeleteAgentRecommendationPolicy
 wellarchitected:DeleteLens
 wellarchitected:DeleteLensShare
 wellarchitected:DeleteProfile
@@ -21796,9 +21872,14 @@ wellarchitected:DisassociateProfiles
 wellarchitected:ExportLens
 wellarchitected:GetAgentContext
 wellarchitected:GetAgentGoal
+wellarchitected:GetAgentOrganizationalReport
+wellarchitected:GetAgentOrganizationalReportData
+wellarchitected:GetAgentPreferences
 wellarchitected:GetAgentProfile
+wellarchitected:GetAgentProfilePolicy
 wellarchitected:GetAgentRecommendation
 wellarchitected:GetAgentRecommendationGeneration
+wellarchitected:GetAgentRecommendationPolicy
 wellarchitected:GetAnswer
 wellarchitected:GetConsolidatedReport
 wellarchitected:GetGlobalSettings
@@ -21816,6 +21897,7 @@ wellarchitected:GetWorkload
 wellarchitected:ImportLens
 wellarchitected:ListAgentContexts
 wellarchitected:ListAgentGoals
+wellarchitected:ListAgentOrganizationalReports
 wellarchitected:ListAgentProfiles
 wellarchitected:ListAgentRecommendationGenerations
 wellarchitected:ListAgentRecommendationItems
@@ -21839,12 +21921,17 @@ wellarchitected:ListTagsForResource
 wellarchitected:ListTemplateShares
 wellarchitected:ListWorkloadShares
 wellarchitected:ListWorkloads
+wellarchitected:PutAgentPreferences
+wellarchitected:PutAgentProfilePolicy
 wellarchitected:PutAgentRecommendationFeedback
+wellarchitected:PutAgentRecommendationPolicy
+wellarchitected:SendAgentOrganizationalReportDataToS3
 wellarchitected:StartAgentRecommendationGeneration
 wellarchitected:TagResource
 wellarchitected:UntagResource
 wellarchitected:UpdateAgentContext
 wellarchitected:UpdateAgentGoal
+wellarchitected:UpdateAgentOrganizationalProfile
 wellarchitected:UpdateAgentProfile
 wellarchitected:UpdateAgentRecommendationStatus
 wellarchitected:UpdateAnswer
