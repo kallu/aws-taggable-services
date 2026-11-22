@@ -12,6 +12,7 @@ airflow-serverless
 amplify
 amplifyuibuilder
 aoss
+apiportal
 app-integrations
 appconfig
 appfabric
@@ -40,6 +41,7 @@ backup-search
 batch
 bcm-dashboards
 bcm-data-exports
+bcm-data-hub
 bcm-pricing-calculator
 bedrock
 bedrock-agentcore
@@ -138,6 +140,7 @@ grafana
 greengrass
 groundstation
 guardduty
+health
 health-agent
 healthlake
 honeycode
@@ -218,6 +221,7 @@ opsworks
 opsworks-cm
 organizations
 osis
+osm
 outposts
 panorama
 partnercentral

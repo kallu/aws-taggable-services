@@ -1,5 +1,6 @@
 a2c
 a4b
+abuse
 access-analyzer
 account
 account-access
@@ -8,6 +9,7 @@ acm-pca
 aco-automation
 action-recommendations
 activate
+agent-discovery
 agent-registry
 agentaccess-mcp
 aidevops
@@ -18,7 +20,9 @@ amplify
 amplifybackend
 amplifyuibuilder
 aoss
+apex
 apigateway
+apiportal
 app-integrations
 appconfig
 appfabric
@@ -58,6 +62,7 @@ backup-storage
 batch
 bcm-dashboards
 bcm-data-exports
+bcm-data-hub
 bcm-pricing-calculator
 bcm-recommended-actions
 bedrock
@@ -300,6 +305,7 @@ opsworks
 opsworks-cm
 organizations
 osis
+osm
 outposts
 panorama
 partnercentral
@@ -449,6 +455,7 @@ wickr
 wisdom
 workdocs
 worklink
+workload-telemetry
 workmail
 workmailmessageflow
 workspaces

@@ -1,9 +1,12 @@
 a2c
+abuse
 account
 action-recommendations
 activate
+agent-discovery
 agentaccess-mcp
 amplifybackend
+apex
 apigateway
 application-signals-mcp
 application-transformation
@@ -56,7 +59,6 @@ geo-maps
 geo-places
 geo-routes
 groundtruthlabeling
-health
 identity-sync
 identitystore
 identitystore-auth
@@ -117,4 +119,5 @@ vpc-lattice-svcs
 vpce
 wam
 workdocs
+workload-telemetry
 workmailmessageflow
