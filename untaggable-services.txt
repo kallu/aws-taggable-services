@@ -15,6 +15,7 @@ appstudio
 arc-zonal-shift
 arsenal
 autoscaling-plans
+aws-catalog
 aws-marketplace-management
 aws-portal
 awsconnector
