@@ -33,7 +33,6 @@ comprehendmedical
 compute-optimizer
 consoleapp
 consolidatedbilling
-continuum
 controlcatalog
 cost-optimization-hub
 customer-verification
@@ -46,6 +45,7 @@ ec2messages
 ecs-mcp
 eks-auth
 eks-mcp
+elasticfilesystem-endpoint
 elastictranscoder
 elemental-activations
 elemental-appliances-software
@@ -59,6 +59,7 @@ freetier
 geo-maps
 geo-places
 geo-routes
+greenlight
 groundtruthlabeling
 identity-sync
 identitystore
@@ -92,6 +93,7 @@ redshift-data
 researchstudio
 rhelkb
 route53-recovery-cluster
+s3files-endpoint
 sagemaker-data-science-assistant
 sagemaker-unified-studio-mcp
 sdb

@@ -86,7 +86,10 @@ comprehend
 config
 connect
 connect-campaigns
+context
+continuum
 controltower
+credentialbroker
 cur
 databrew
 dataexchange

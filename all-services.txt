@@ -121,10 +121,12 @@ connect
 connect-campaigns
 consoleapp
 consolidatedbilling
+context
 continuum
 controlcatalog
 controltower
 cost-optimization-hub
+credentialbroker
 cur
 customer-verification
 databrew
@@ -162,6 +164,7 @@ eks-mcp
 elasticache
 elasticbeanstalk
 elasticfilesystem
+elasticfilesystem-endpoint
 elasticloadbalancing
 elasticmapreduce
 elastictranscoder
@@ -201,6 +204,7 @@ globalaccelerator
 glue
 grafana
 greengrass
+greenlight
 groundstation
 groundtruthlabeling
 guardduty
@@ -368,6 +372,7 @@ s3-object-lambda
 s3-outposts
 s3express
 s3files
+s3files-endpoint
 s3tables
 s3vectors
 sagemaker
