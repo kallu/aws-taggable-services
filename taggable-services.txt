@@ -62,12 +62,14 @@ cleanrooms
 cleanrooms-ml
 cloud9
 clouddirectory
+cloudextensions
 cloudformation
 cloudfront
 cloudhsm
 cloudsearch
 cloudtrail
 cloudwatch
+coda
 codeartifact
 codecatalyst
 codecommit

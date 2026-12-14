@@ -4,6 +4,7 @@ abuse
 access-analyzer
 account
 account-access
+account-resolution-center
 acm
 acm-pca
 aco-automation
@@ -86,6 +87,7 @@ cleanrooms
 cleanrooms-ml
 cloud9
 clouddirectory
+cloudextensions
 cloudformation
 cloudfront
 cloudfront-keyvaluestore
@@ -95,6 +97,8 @@ cloudshell
 cloudtrail
 cloudtrail-data
 cloudwatch
+coda
+coda-access
 codeartifact
 codebuild
 codecatalyst

@@ -1,6 +1,7 @@
 a2c
 abuse
 account
+account-resolution-center
 action-recommendations
 activate
 agent-discovery
@@ -25,6 +26,7 @@ bedrock-websearch
 cloudfront-keyvaluestore
 cloudshell
 cloudtrail-data
+coda-access
 codebuild
 codedeploy-commands-secure
 codeguru
